@@ -28,16 +28,16 @@ This repository serves as the single source of truth for all RNZ brand assets. A
 
 | Asset | URL |
 |-------|-----|
-| Logo Black | `https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/logo/rnz-black.svg` |
-| Logo White | `https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/logo/rnz-white.svg` |
-| Logo Current | `https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/logo/rnz-current.svg` |
-| RNZ Labs | `https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/subbrands/rnz-labs.svg` |
-| RNZ AI | `https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/subbrands/rnz-ai.svg` |
-| RNZ Web | `https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/subbrands/rnz-web.svg` |
-| RNZ Commerce | `https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/subbrands/rnz-commerce.svg` |
-| RNZ Infra | `https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/subbrands/rnz-infra.svg` |
-| Badge | `https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/badge/powered-by-rnz.svg` |
-| Favicon | `https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/favicon/rnz-favicon.svg` |
+| Logo Black | `https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/logo/rnz-black.svg` |
+| Logo White | `https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/logo/rnz-white.svg` |
+| Logo Current | `https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/logo/rnz-current.svg` |
+| RNZ Labs | `https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/subbrands/rnz-labs.svg` |
+| RNZ AI | `https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/subbrands/rnz-ai.svg` |
+| RNZ Web | `https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/subbrands/rnz-web.svg` |
+| RNZ Commerce | `https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/subbrands/rnz-commerce.svg` |
+| RNZ Infra | `https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/subbrands/rnz-infra.svg` |
+| Badge | `https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/badge/powered-by-rnz.svg` |
+| Favicon | `https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/favicon/rnz-favicon.svg` |
 
 Replace `@latest` with:
 - `@1.0.0` - exact version
@@ -45,6 +45,8 @@ Replace `@latest` with:
 - `@latest` - always latest
 
 ## Structure
+
+```
 ├── README.md
 ├── package.json
 ├── .gitignore
@@ -95,30 +97,30 @@ Cea mai simplă metodă - fără instalări, direct din GitHub:
 
 ```html
 <!-- Logo variants -->
-<img src="https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/logo/rnz-black.svg" alt="RNZ Logo" width="150">
-<img src="https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/logo/rnz-white.svg" alt="RNZ Logo White" width="150">
-<img src="https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/logo/rnz-current.svg" alt="RNZ Logo" width="150">
+<img src="https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/logo/rnz-black.svg" alt="RNZ Logo" width="150">
+<img src="https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/logo/rnz-white.svg" alt="RNZ Logo White" width="150">
+<img src="https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/logo/rnz-current.svg" alt="RNZ Logo" width="150">
 
 <!-- Subbrands -->
-<img src="https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/subbrands/rnz-labs.svg" alt="RNZ Labs" width="120">
-<img src="https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/subbrands/rnz-ai.svg" alt="RNZ AI" width="100">
-<img src="https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/subbrands/rnz-web.svg" alt="RNZ Web" width="100">
+<img src="https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/subbrands/rnz-labs.svg" alt="RNZ Labs" width="120">
+<img src="https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/subbrands/rnz-ai.svg" alt="RNZ AI" width="100">
+<img src="https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/subbrands/rnz-web.svg" alt="RNZ Web" width="100">
 
 <!-- Badge -->
-<img src="https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/badge/powered-by-rnz.svg" alt="Powered by RNZ" width="200">
+<img src="https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/badge/powered-by-rnz.svg" alt="Powered by RNZ" width="200">
 
 <!-- Favicon -->
-<link rel="icon" href="https://cdn.jsdelivr.net/gh/rnz/rnz-brand@latest/brand/favicon/rnz-favicon.svg">
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@latest/brand/favicon/rnz-favicon.svg">
 ```
 
 **Pentru versionare explicită:**
 ```html
-<img src="https://cdn.jsdelivr.net/gh/rnz/rnz-brand@1.0.0/brand/logo/rnz-black.svg">
+<img src="https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@1.0.0/brand/logo/rnz-black.svg">
 ```
 
 **Pentru ultima versiune minor/patch:**
 ```html
-<img src="https://cdn.jsdelivr.net/gh/rnz/rnz-brand@1/brand/logo/rnz-black.svg">
+<img src="https://cdn.jsdelivr.net/gh/rnzor/rnz-brand@1/brand/logo/rnz-black.svg">
 ```
 
 ### HTML (Local)
@@ -127,6 +129,7 @@ Cea mai simplă metodă - fără instalări, direct din GitHub:
 <!-- Logo variants -->
 <img src="rnz-brand/brand/logo/rnz-black.svg" alt="RNZ Logo" width="150">
 <img src="rnz-brand/brand/logo/rnz-white.svg" alt="RNZ Logo White" width="150">
+```
 
 ### React / Next.js
 
