@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RNZ Brand - HTML Examples</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      padding: 40px;
+      background: #f5f5f5;
+    }
+    .section {
+      margin-bottom: 40px;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+    }
+    .logo-container {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .logo-item {
+      text-align: center;
+    }
+    .logo-item h3 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      color: #666;
+    }
+    .dark-section {
+      background: #1a1a1a;
+      color: white;
+    }
+    img {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <h1>RNZ Brand Assets - HTML Usage</h1>
+
+  <!-- Logo Variants -->
+  <div class="section">
+    <h2>Logo Variants</h2>
+    <div class="logo-container">
+      <div class="logo-item">
+        <h3>Black (Default)</h3>
+        <img src="brand/logo/rnz-black.svg" alt="RNZ Logo Black" width="150">
+      </div>
+      <div class="logo-item">
+        <h3>White</h3>
+        <img src="brand/logo/rnz-white.svg" alt="RNZ Logo White" width="150">
+      </div>
+      <div class="logo-item">
+        <h3>Current Color</h3>
+        <img src="brand/logo/rnz-current.svg" alt="RNZ Logo Current" width="150" style="color: #0066cc;">
+      </div>
+    </div>
+  </div>
+
+  <!-- Subbrands -->
+  <div class="section">
+    <h2>Subbrands</h2>
+    <div class="logo-container">
+      <div class="logo-item">
+        <h3>RNZ Labs</h3>
+        <img src="brand/subbrands/rnz-labs.svg" alt="RNZ Labs" width="120">
+      </div>
+      <div class="logo-item">
+        <h3>RNZ AI</h3>
+        <img src="brand/subbrands/rnz-ai.svg" alt="RNZ AI" width="100">
+      </div>
+      <div class="logo-item">
+        <h3>RNZ Web</h3>
+        <img src="brand/subbrands/rnz-web.svg" alt="RNZ Web" width="100">
+      </div>
+      <div class="logo-item">
+        <h3>RNZ Commerce</h3>
+        <img src="brand/subbrands/rnz-commerce.svg" alt="RNZ Commerce" width="140">
+      </div>
+      <div class="logo-item">
+        <h3>RNZ Infra</h3>
+        <img src="brand/subbrands/rnz-infra.svg" alt="RNZ Infra" width="120">
+      </div>
+    </div>
+  </div>
+
+  <!-- Badge -->
+  <div class="section">
+    <h2>Badge</h2>
+    <img src="brand/badge/powered-by-rnz.svg" alt="Powered by RNZ" width="200">
+  </div>
+
+  <!-- Dark Background Test -->
+  <div class="section dark-section">
+    <h2>White Logo on Dark Background</h2>
+    <div class="logo-container">
+      <img src="brand/logo/rnz-white.svg" alt="RNZ Logo White" width="150">
+    </div>
+  </div>
+
+  <!-- Inline SVG Example -->
+  <div class="section">
+    <h2>Inline SVG with CSS Styling</h2>
+    <div style="color: #0066cc; width: 150px;">
+      <img src="brand/logo/rnz-current.svg" alt="RNZ Logo Colored" width="150">
+    </div>
+  </div>
+
+</body>
+</html>

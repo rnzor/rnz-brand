@@ -1,0 +1,54 @@
+{
+  "name": "@rnz/react",
+  "version": "1.0.0",
+  "description": "React components for RNZ brand assets",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./rnz-logo": {
+      "import": "./dist/components/RNZLogo.mjs",
+      "require": "./dist/components/RNZLogo.js",
+      "types": "./dist/components/RNZLogo.d.ts"
+    },
+    "./rnz-badge": {
+      "import": "./dist/components/RNZBadge.mjs",
+      "require": "./dist/components/RNZBadge.js",
+      "types": "./dist/components/RNZBadge.d.ts"
+    },
+    "./rnz-subbrand": {
+      "import": "./dist/components/RNZSubbrand.mjs",
+      "require": "./dist/components/RNZSubbrand.js",
+      "types": "./dist/components/RNZSubbrand.d.ts"
+    }
+  },
+  "files": [
+    "dist/"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "react",
+    "brand",
+    "logo",
+    "rnz",
+    "components"
+  ],
+  "author": "RNZ",
+  "license": "MIT",
+  "homepage": "https://github.com/rnz/rnz-brand"
+}

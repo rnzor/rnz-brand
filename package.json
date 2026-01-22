@@ -1,0 +1,19 @@
+{
+  "name": "rnz-brand",
+  "version": "1.0.0",
+  "description": "Centralized brand assets for RNZ - logos, badges, and sub-brands",
+  "main": "brand/logo/rnz.svg",
+  "files": [
+    "brand/"
+  ],
+  "keywords": [
+    "brand",
+    "logo",
+    "rnz",
+    "assets",
+    "svg"
+  ],
+  "author": "RNZ",
+  "license": "MIT",
+  "homepage": "https://github.com/rnz/rnz-brand"
+}
